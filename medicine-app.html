@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediCare - Medicine App</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f8f9fa;
+    }
+    .navbar {
+      background: #0066cc;
+    }
+    .navbar-brand, .nav-link {
+      color: white !important;
+      font-weight: 500;
+    }
+    .hero {
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #0066cc, #00bcd4);
+      color: white;
+      text-align: center;
+    }
+    .hero img {
+      max-width: 400px;
+      margin-top: 20px;
+    }
+    .section-title {
+      margin: 50px 0 20px;
+      text-align: center;
+      font-weight: bold;
+      color: #333;
+    }
+    .card {
+      border-radius: 12px;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #0066cc;
+      color: white;
+      padding: 40px 20px;
+      margin-top: 50px;
+    }
+    footer h5 {
+      font-weight: bold;
+    }
+    .testimonial {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#">💊 MediCare</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#medicines">Medicines</a></li>
+          <li class="nav-item"><a class="nav-link" href="#doctors">Doctors</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Welcome to MediCare</h1>
+    <p>Your trusted app for medicines, doctors, and prescriptions</p>
+    <form class="d-flex justify-content-center mt-4" style="max-width:500px;margin:auto;">
+      <input class="form-control me-2" type="search" placeholder="Search medicines or doctors">
+      <button class="btn btn-light" type="submit">Search</button>
+    </form>
+    <img src="https://cdn-icons-png.flaticon.com/512/2966/2966480.png" alt="Medicine">
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="container">
+    <h2 class="section-title">Our Services</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card p-4 text-center">
+          <h5>🛒 Order Medicines</h5>
+          <p>Buy medicines online with doorstep delivery.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-4 text-center">
+          <h5>👩‍⚕️ Consult Doctors</h5>
+          <p>Book online or offline appointments instantly.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-4 text-center">
+          <h5>📋 Track Prescriptions</h5>
+          <p>Upload prescriptions & track medicine usage.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Medicines -->
+  <section id="medicines" class="container">
+    <h2 class="section-title">Available Medicines</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card p-3">
+          <img src="https://cdn-icons-png.flaticon.com/512/2966/2966480.png" class="card-img-top" alt="Paracetamol">
+          <h5 class="mt-3">Paracetamol</h5>
+          <p>For fever and mild pain relief.</p>
+          <p><strong>₹50</strong></p>
+          <button class="btn btn-primary btn-sm">Order Now</button>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-3">
+          <img src="https://cdn-icons-png.flaticon.com/512/2966/2966504.png" class="card-img-top" alt="Amoxicillin">
+          <h5 class="mt-3">Amoxicillin</h5>
+          <p>Antibiotic for bacterial infections.</p>
+          <p><strong>₹120</strong></p>
+          <button class="btn btn-primary btn-sm">Order Now</button>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-3">
+          <img src="https://cdn-icons-png.flaticon.com/512/2966/2966494.png" class="card-img-top" alt="Cetirizine">
+          <h5 class="mt-3">Cetirizine</h5>
+          <p>Helps with allergy symptoms.</p>
+          <p><strong>₹30</strong></p>
+          <button class="btn btn-primary btn-sm">Order Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Doctors -->
+  <section id="doctors" class="container">
+    <h2 class="section-title">Our Doctors</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card p-3 text-center">
+          <img src="https://cdn-icons-png.flaticon.com/512/2922/2922506.png" width="100" class="mx-auto">
+          <h5 class="mt-2">Dr. A. Kumar</h5>
+          <p>General Physician</p>
+          <button class="btn btn-success btn-sm">Book Appointment</button>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-3 text-center">
+          <img src="https://cdn-icons-png.flaticon.com/512/2922/2922561.png" width="100" class="mx-auto">
+          <h5 class="mt-2">Dr. Meera</h5>
+          <p>Dermatologist</p>
+          <button class="btn btn-success btn-sm">Book Appointment</button>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-3 text-center">
+          <img src="https://cdn-icons-png.flaticon.com/512/2922/2922719.png" width="100" class="mx-auto">
+          <h5 class="mt-2">Dr. Rahul</h5>
+          <p>Cardiologist</p>
+          <button class="btn btn-success btn-sm">Book Appointment</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="container">
+    <h2 class="section-title">What Our Patients Say</h2>
+    <div id="testimonialCarousel" class="carousel slide">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="testimonial">
+            <p>“MediCare made it so easy to order medicines. Fast delivery!”</p>
+            <strong>- Ramesh</strong>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="testimonial">
+            <p>“I booked an appointment online and consulted with Dr. Meera. Excellent service!”</p>
+            <strong>- Anjali</strong>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="testimonial">
+            <p>“The app is simple and professional. I love the reminder feature.”</p>
+            <strong>- Rajesh</strong>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="container">
+    <h2 class="section-title">FAQ</h2>
+    <div class="accordion" id="faqAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+            Can I buy medicines without prescription?
+          </button>
+        </h2>
+        <div id="faq1" class="accordion-collapse collapse show">
+          <div class="accordion-body">Some medicines require a prescription. Always consult a doctor before use.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+            Are online consultations available?
+          </button>
+        </h2>
+        <div id="faq2" class="accordion-collapse collapse">
+          <div class="accordion-body">Yes, you can book appointments with doctors through the app.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <h5>About MediCare</h5>
+          <p>MediCare is your trusted healthcare partner for medicines, doctors, and prescriptions.</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="#services" class="text-white">Services</a></li>
+            <li><a href="#medicines" class="text-white">Medicines</a></li>
+            <li><a href="#doctors" class="text-white">Doctors</a></li>
+            <li><a href="#faq" class="text-white">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>Contact</h5>
+          <p>📞 +91 987654321052</p>
+          <p>✉ support@medicare.com</p>
+          <p>📍 City, Country</p>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-3">&copy; 2025 MediCare. All rights reserved.</div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
